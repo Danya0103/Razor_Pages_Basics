@@ -1,0 +1,12 @@
+﻿@page
+@model YourProjectName.Pages.HelloModel
+@{
+    ViewData["Title"] = "Привіт";
+}
+
+<h1>@ViewData["Title"]</h1>
+
+<p>Дані передано через властивість PageModel (Message):</p>
+<div class="alert alert-success">
+    <strong>@Model.Message</strong>
+</div>

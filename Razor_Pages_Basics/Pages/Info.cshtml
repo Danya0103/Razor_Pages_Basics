@@ -1,0 +1,15 @@
+﻿@page
+@model RazorPages_Basics.Pages.InfoModel
+@{
+    ViewData["Title"] = "Інформація";
+}
+
+<h1>@ViewData["Title"]</h1>
+
+<p>Дані передано через ViewData та ViewBag:</p>
+<div class="alert alert-info">
+    <strong>ViewData:</strong> @ViewData["Greeting"]
+</div>
+<div class="alert alert-warning">
+    <strong>ViewBag:</strong> Сьогоднішня дата: @ViewBag.CurrentDate
+</div>

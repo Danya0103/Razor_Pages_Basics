@@ -1,0 +1,17 @@
+﻿@page
+@model RazorPages_Basics.Pages.ContactModel
+@{
+    ViewData["Title"] = "Контакти";
+}
+
+<h1>@ViewData["Title"]</h1>
+
+<p>@Model.Message</p>
+
+<form method="post">
+    <div class="form-group">
+        <label asp-for="Name">Ім'я:</label>
+        <input asp-for="Name" class="form-control" />
+    </div>
+    <button type="submit" class="btn btn-primary mt-2">Відправити</button>
+</form>

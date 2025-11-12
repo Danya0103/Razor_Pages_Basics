@@ -1,0 +1,15 @@
+﻿@page "{id:int?}"
+@model RazorPages_Basics.Pages.ProductModel
+@{
+    ViewData["Title"] = "Деталі Продукту";
+}
+
+<h1>@ViewData["Title"]</h1>
+
+<p>Інформація про продукт:</p>
+<ul class="list-group">
+    <li class="list-group-item"><strong>ID Продукту (Параметр Маршруту):</strong> @Model.ProductId</li>
+    <li class="list-group-item"><strong>Колір (Query-параметр):</strong> @Model.Color</li>
+    <li class="list-group-item"><strong>Сторінка (Query-параметр):</strong> @Model.PageNumber</li>
+</ul>
+<p><strong>URL для перевірки:</strong> /Product/5?color=red&page=2</p>

@@ -1,0 +1,22 @@
+﻿@page
+@model RazorPages_Basics.Pages.FeedbackModel
+@{
+    ViewData["Title"] = "Зворотний зв'язок";
+}
+
+<h1>@ViewData["Title"]</h1>
+
+@if (ViewData["PostMessage"] != null)
+{
+    <div class="alert alert-success">
+        <strong>@ViewData["PostMessage"]</strong>
+    </div>
+}
+
+<form method="post">
+    <div class="form-group">
+        <label asp-for="Comment">Коментар:</label>
+        <textarea asp-for="Comment" class="form-control" rows="4"></textarea>
+    </div>
+    <button type="submit" class="btn btn-primary mt-2">Відправити</button>
+</form>
